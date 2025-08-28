@@ -1,0 +1,20 @@
+on(construct){
+   var _SafeStr_6 = 157;
+   var _SafeStr_7 = 1;
+   backgroundDown = "ButtonTabDown";
+   backgroundUp = "ButtonTabUp";
+   enabled = true;
+   icon = "\"\"";
+   label = "\"\"";
+   radio = false;
+   selected = true;
+   styleName = "MiddleBrownTabButton";
+   toggle = true;
+}
+
+/** 
+ * WARNING: The original code has obfuscated identifiers.
+ * List of replacements follows:
+ * @identifier _SafeStr_6 = "\x01"
+ * @identifier _SafeStr_7 = "\x0f"
+ */

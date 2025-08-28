@@ -1,0 +1,21 @@
+on(construct){
+   var _SafeStr_6 = 579;
+   var _SafeStr_7 = 1;
+   cellRenderer = "UI_FriendsDisconnectedItem";
+   columnsProperties = [];
+   columnsProperties[0] = "account";
+   columnsWidths = [];
+   columnsWidths[0] = 150;
+   enabled = false;
+   multipleSelection = false;
+   rowHeight = 20;
+   styleName = "LightBrownDataGrid";
+   titleHeight = 20;
+}
+
+/** 
+ * WARNING: The original code has obfuscated identifiers.
+ * List of replacements follows:
+ * @identifier _SafeStr_6 = "\x01"
+ * @identifier _SafeStr_7 = "\x0f"
+ */
